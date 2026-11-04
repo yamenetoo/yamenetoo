@@ -73,8 +73,12 @@ I am currently a PhD candidate at the Faculty of Mathematics, Statistics and Com
 
 | Project | Description |
 |---|---|
-| [Artificial-Neural-Network-Analysis-Using-Statistical-Approaches](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) | Statistical approaches for analyzing and tuning artificial neural networks (MIT) |
-| [Fast-Face-tracking](https://github.com/yamenetoo/Fast-Face-tracking) | Fast face tracking in Python (MIT) |
+| [Artificial-Neural-Network-Analysis-Using-Statistical-Approaches](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) | `annstat`: statistical tuning, inference and compression of trained neural networks, with a GPU experiment suite and Colab notebooks (MIT) |
+| [bootqcc](https://github.com/yamenetoo/Statistical-Repository/tree/main/bootqcc) | R package: parametric bootstrap control charts for any distribution, prepared for CRAN (MIT) |
+| [UnitTrans](https://github.com/yamenetoo/Statistical-Repository/tree/main/UnitTrans) | R package: distributions on (0,1) from monotone transformations of baseline laws, with maximum likelihood, model search and bootstrap goodness of fit |
+| [geedownload](https://github.com/yamenetoo/RremoteSensing/tree/main/geedownload) | Python package and REST API: search an area by name, download any Google Earth Engine dataset, draw cartopy maps; interface in Arabic, Persian and English (MIT) |
+| [usgs-splib07](https://github.com/yamenetoo/RremoteSensing/tree/main/USGS) | Python API for the USGS Spectral Library v7: download, preprocessing, sensor bands and spectral matching (MIT) |
+| [Fast-Face-tracking](https://github.com/yamenetoo/Fast-Face-tracking) | `fastfacetrack`: face detection and classification on video, plus SWIFT-MO for moving objects (MIT) |
 | [seqgrow](https://github.com/yamenetoo/seqgrow) | Python package (MIT) |
 | [UQXGD](https://github.com/yamenetoo/UQXGD) | R package for distribution modeling |
 | [CodeAnalyzer](https://github.com/yamenetoo/CodeAnalyzer) | Python tool for analyzing source code (MIT) |
@@ -84,14 +88,15 @@ I am currently a PhD candidate at the Faculty of Mathematics, Statistics and Com
 
 | Project | Description |
 |---|---|
-| [Statistical-Repository](https://github.com/yamenetoo/Statistical-Repository) | Statistical methods and experiments in Jupyter notebooks |
-| [fractional-delayed-fault-model](https://github.com/yamenetoo/fractional-delayed-fault-model) | Fractional dynamic model with delay for interaction between faults |
-| [RremoteSensing](https://github.com/yamenetoo/RremoteSensing) | Remote sensing utilities in Python |
+| [Statistical-Repository](https://github.com/yamenetoo/Statistical-Repository) | R and Python code behind statistics papers and packages: bootqcc, UnitTrans, KwLccharts, stress–strength reliability, fuzzy quantile regression |
+| [fractional-delayed-fault-model](https://github.com/yamenetoo/fractional-delayed-fault-model) | Fractional dynamic model with delay for interacting faults, with the validation study, the article and a conference version |
+| [RremoteSensing](https://github.com/yamenetoo/RremoteSensing) | Remote sensing tools in Python: Dynamic World, Markov–CA land cover, geedownload and usgs-splib07 |
 | [SRF_S2](https://github.com/yamenetoo/SRF_S2) | Sentinel-2 spectral response function tools |
-| [Sismic-V1](https://github.com/yamenetoo/Sismic-V1) | Seismic modeling in Python |
+| [Sismic-V1](https://github.com/yamenetoo/Sismic-V1) | Seismic data processing and earthquake monitoring in Python |
 | [Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria](https://github.com/yamenetoo/Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria) | Attention-based multi-asset forecasting with news-driven criteria (MIT) |
 | [Model-Pruning-](https://github.com/yamenetoo/Model-Pruning-) | Neural network pruning experiments |
 | [medsent](https://github.com/yamenetoo/medsent) | Medical sentiment analysis in Python |
+| [AEMT-OSCP](https://github.com/yamenetoo/AEMT-OSCP) | Evolutionary modularization for parallelizing sequential code (C++) |
 | [currency-calculator](https://github.com/yamenetoo/currency-calculator) | Web-based currency calculator |
 | [yamenetoo.github.io](https://github.com/yamenetoo/yamenetoo.github.io) | My personal website |
 
