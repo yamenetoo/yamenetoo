@@ -2,7 +2,7 @@
 
 # Mohamad Yamen Al-Mohamad
 
-### PhD Candidate in Statistics · Department of Statistics, University of Tabriz
+### PhD  in Statistics · Department of Statistics, University of Tabriz
 
 *Mathematical Statistics · Machine Learning · Deep Learning*
 
