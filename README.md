@@ -15,6 +15,13 @@
 
 ---
 
+## Start with these research packages
+
+- [fuzzysample](https://github.com/yamenetoo/fuzzysample): fuzzy statistics and simulation.
+- [annstat](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches): statistical neural network analysis.
+- [xgamma](https://github.com/yamenetoo/xgamma): probability distributions in Python and R.
+- [supgrow](https://github.com/yamenetoo/sup-score-growth): statistical tests for network growth.
+
 ## 👋 About me
 
 I am a statistician working at the intersection of **mathematical statistics** and **deep learning**. My research develops new probability models and inferential tools, and studies neural networks through a statistical lens: how to analyze, tune, prune and understand them with rigorous methods. I also apply these ideas to image analysis, remote sensing and dynamical systems.
@@ -82,7 +89,7 @@ I am currently a PhD candidate at the Faculty of Mathematics, Statistics and Com
 | [seqgrow](https://github.com/yamenetoo/seqgrow) | Python package (MIT) |
 | [UQXGD](https://github.com/yamenetoo/UQXGD) | R package for distribution modeling |
 | [CodeAnalyzer](https://github.com/yamenetoo/CodeAnalyzer) | Python tool for analyzing source code (MIT) |
-| [LaTeX2Word](https://github.com/yamenetoo/LaTeX2Word) | Utilities for converting LaTeX documents to Word |
+| [LaTeX2Word](https://github.com/yamenetoo/LaTeX2Word) | Placeholder; implementation not yet available |
 
 ## ⭐ Featured projects
 
@@ -94,7 +101,7 @@ I am currently a PhD candidate at the Faculty of Mathematics, Statistics and Com
 | [SRF_S2](https://github.com/yamenetoo/SRF_S2) | Sentinel-2 spectral response function tools |
 | [Sismic-V1](https://github.com/yamenetoo/Sismic-V1) | Seismic data processing and earthquake monitoring in Python |
 | [Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria](https://github.com/yamenetoo/Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria) | Attention-based multi-asset forecasting with news-driven criteria (MIT) |
-| [Model-Pruning-](https://github.com/yamenetoo/Model-Pruning-) | Neural network pruning experiments |
+| [Model-Pruning-](https://github.com/yamenetoo/Model-Pruning-) | Placeholder; implementation not yet available |
 | [medsent](https://github.com/yamenetoo/medsent) | Medical sentiment analysis in Python |
 | [AEMT-OSCP](https://github.com/yamenetoo/AEMT-OSCP) | Evolutionary modularization for parallelizing sequential code (C++) |
 | [currency-calculator](https://github.com/yamenetoo/currency-calculator) | Web-based currency calculator |
