@@ -2,7 +2,7 @@
 
 # Mohamad Yamen Al-Mohamad
 
-### PhD  in Statistics · Department of Statistics, University of Tabriz
+### PhD Candidate in Statistics · Department of Statistics, University of Tabriz
 
 *Mathematical Statistics · Machine Learning · Deep Learning*
 
@@ -21,6 +21,10 @@
 - [annstat](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches): statistical neural network analysis.
 - [xgamma](https://github.com/yamenetoo/xgamma): probability distributions in Python and R.
 - [supgrow](https://github.com/yamenetoo/sup-score-growth): statistical tests for network growth.
+- [SeqGrow](https://github.com/yamenetoo/seqgrow): sequential neuron admission with online FDR control.
+- [Neural Distribution Transformation](https://github.com/yamenetoo/neural-distribution-transformation): monotone neural quantile maps.
+
+For installation instructions, reproducible examples and research limitations, open the individual project READMEs. If a package helps your work, consider starring it and citing the relevant research.
 
 ## 👋 About me
 
@@ -116,7 +120,7 @@ The full, up-to-date list is on [Google Scholar](https://scholar.google.com/cita
 
 ## 🎓 Academic activity
 
-- PhD in Statistics, University of Tabriz
+- PhD candidate in Statistics, University of Tabriz
 - Research in statistics and deep learning, with several articles accepted for publication
 - Interest in teaching deep learning to statistics graduate students
 - Interest in building scientific infrastructure: journals, conferences and research software
